@@ -1,0 +1,6 @@
+C:\Users\Admin\source\repos\Mahinay_IT201WM_Lesson5Activity\Mahinay_IT201WM_Lesson5Activity\obj\Debug\Mahinay_IT201WM_Lesson5Activity.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Mahinay_IT201WM_Lesson5Activity\Mahinay_IT201WM_Lesson5Activity\obj\Debug\Mahinay_IT201WM_Lesson5Activity.Form1.resources
+C:\Users\Admin\source\repos\Mahinay_IT201WM_Lesson5Activity\Mahinay_IT201WM_Lesson5Activity\obj\Debug\Mahinay_IT201WM_Lesson5Activity.Form2.resources
+C:\Users\Admin\source\repos\Mahinay_IT201WM_Lesson5Activity\Mahinay_IT201WM_Lesson5Activity\obj\Debug\Mahinay_IT201WM_Lesson5Activity.Properties.Resources.resources
+C:\Users\Admin\source\repos\Mahinay_IT201WM_Lesson5Activity\Mahinay_IT201WM_Lesson5Activity\obj\Debug\Mahinay_IT201WM_Lesson5Activity.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\Mahinay_IT201WM_Lesson5Activity\Mahinay_IT201WM_Lesson5Activity\obj\Debug\Mahinay_IT201WM_Lesson5Activity.csproj.CoreCompileInputs.cache
